@@ -1,0 +1,66 @@
+{
+  "gsc_credentials_path": "gsc_credentials.json",
+  "ga4_credentials_path": "ga4_credentials.json",
+  "groq_api_key": "your_groq_api_key_here",
+  "target_domains": [
+    "dubaicosmeticsurgery.com",
+    "yourdomain.com"
+  ],
+  "optimization_schedule": {
+    "landing_pages": "daily",
+    "blog_content": "weekly",
+    "performance_review": "monthly"
+  },
+  "automation_settings": {
+    "auto_create_prs": true,
+    "auto_merge_prs": false,
+    "notification_email": "your-email@example.com",
+    "slack_webhook": "your-slack-webhook-url",
+    "max_concurrent_workflows": 5,
+    "retry_failed_workflows": true,
+    "max_retries": 3
+  },
+  "performance_thresholds": {
+    "min_page_speed": 2.0,
+    "min_seo_score": 70,
+    "min_conversion_rate": 2.0,
+    "max_bounce_rate": 60
+  },
+  "content_settings": {
+    "min_word_count": 1500,
+    "max_word_count": 3000,
+    "target_keyword_density": 2.5,
+    "min_internal_links": 3,
+    "content_tone": "professional"
+  },
+  "optimization_priorities": {
+    "high_priority_pages": [
+      "/",
+      "/services",
+      "/about",
+      "/contact"
+    ],
+    "medium_priority_pages": [
+      "/blog",
+      "/portfolio",
+      "/testimonials"
+    ],
+    "low_priority_pages": [
+      "/privacy",
+      "/terms",
+      "/sitemap"
+    ]
+  },
+  "ai_settings": {
+    "groq_model": "llama3-8b-8192",
+    "temperature": 0.7,
+    "max_tokens": 3000,
+    "content_quality_threshold": 80
+  },
+  "monitoring": {
+    "enable_performance_tracking": true,
+    "enable_error_logging": true,
+    "enable_success_notifications": true,
+    "log_level": "INFO"
+  }
+}

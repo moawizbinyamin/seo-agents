@@ -1,0 +1,24 @@
+{
+  "name": "seo-agent-project",
+  "version": "1.0.0",
+  "description": "AI-powered SEO agent system with Google Search Console and Analytics integration",
+  "main": "ga4-dwell-time-analyzer.js",
+  "type": "module",
+  "scripts": {
+    "analyze": "node ga4-dwell-time-analyzer.js",
+    "analyze-page": "node ga4-dwell-time-analyzer.js"
+  },
+  "dependencies": {
+    "@google-analytics/data": "^3.3.0",
+    "dotenv": "^17.2.3"
+  },
+  "keywords": [
+    "seo",
+    "analytics",
+    "google-search-console",
+    "ai",
+    "automation"
+  ],
+  "author": "SEO Agent Project",
+  "license": "MIT"
+}
